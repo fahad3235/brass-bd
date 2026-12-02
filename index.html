@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brass BD — ধামরাইয়ের পিতল</title>
+<meta name="description" content="Brass BD — offline bilingual guide to Dhamrai brassware, Bangladesh's traditional brass and bell-metal craft: history, crafts, techniques, alloys, authenticity checks, care and quiz.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <p class="kicker" data-i18n="heroKicker">Traditional metal craft of Dhamrai, Bangladesh</p>
+      <button id="lang-btn" class="lang-btn" type="button">বাংলা</button>
+    </div>
+    <h1 data-i18n="heroTitle">Brass of Dhamrai</h1>
+    <p class="hero-sub" data-i18n="heroSub">Pots, bowls, cymbals and deities — cast by hand in Dhamrai for centuries. Learn the craft, the alloys, the techniques, and how to tell real hand-cast brass from machine-made copies.</p>
+    <div class="facts">
+      <div class="fact"><strong data-i18n="factDhamrai">Dhamrai, Dhaka</strong><span data-i18n="factDhamraiSub">on the Bangshi river, ~40 km NW of Dhaka</span></div>
+      <div class="fact"><strong data-i18n="factPala">Pala dynasty</strong><span data-i18n="factPalaSub">craft traced to 800–1100 AD</span></div>
+      <div class="fact"><strong data-i18n="factTech">5 techniques</strong><span data-i18n="factTechSub">lost-wax, clay, sand, spoon, plate</span></div>
+      <div class="fact"><strong data-i18n="factLeft">~10 workshops left</strong><span data-i18n="factLeftSub">from ~1,000 families a decade ago</span></div>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs wrap" aria-label="Sections">
+  <button class="tab-btn active" data-tab="guide" type="button" data-i18n="tabGuide">Guide</button>
+  <button class="tab-btn" data-tab="crafts" type="button" data-i18n="tabCrafts">Crafts</button>
+  <button class="tab-btn" data-tab="techniques" type="button" data-i18n="tabTechniques">Techniques</button>
+  <button class="tab-btn" data-tab="alloys" type="button" data-i18n="tabAlloys">Alloys</button>
+  <button class="tab-btn" data-tab="check" type="button" data-i18n="tabCheck">Real or Fake</button>
+  <button class="tab-btn" data-tab="care" type="button" data-i18n="tabCare">Care &amp; Visit</button>
+  <button class="tab-btn" data-tab="quiz" type="button" data-i18n="tabQuiz">Quiz</button>
+</nav>
+
+<main class="wrap">
+  <!-- GUIDE -->
+  <section class="tab-panel active" id="tab-guide">
+    <h2 data-i18n="guideIntroTitle">What is Dhamrai brassware?</h2>
+    <p data-i18n="guideIntro">Dhamrai, in Dhaka District on the Bangshi river, is Bangladesh’s main centre of traditional metal casting. Hereditary Kansari (brazier) artisans cast brass, bell-metal (kansa) and bronze into water pots, dishes, bowls, cymbals, figurines and religious effigies — mostly by lost-wax casting, where the clay mold is smashed after a single use, so every piece is unique.</p>
+
+    <h2 data-i18n="timelineTitle">Timeline</h2>
+    <ol id="timeline-list" class="timeline"></ol>
+
+    <h2 data-i18n="factsTitle">8 verified facts</h2>
+    <p data-i18n="factsSub">Each fact carries its source. Where sources disagree, the range is shown — not a single blended figure.</p>
+    <ol id="facts-list" class="facts-list"></ol>
+
+    <h2 data-i18n="declineTitle">The decline</h2>
+    <p data-i18n="declineText">In the early 1950s about 30 villages in the Dhamrai–Shimulia region worked in the trade. About a decade ago roughly 1,000 families still depended on it. Today the figures differ by source — about 100 families (Wikipedia), about 10 workshops (heritagehub), about 10–12 families (ICH Courier) — but all agree on the direction: rising raw-material prices and falling demand, as cheaper machine-made steel, crystal and ceramic goods spread, have pushed a centuries-old craft to the edge. The Banik family’s IPDMC (Initiative for the Preservation of Dhamrai Metal Casting) works to keep it alive.</p>
+
+    <h2 data-i18n="rathTitle">Dhamrai Rath Jatra</h2>
+    <p id="rath-text"></p>
+
+    <h2 data-i18n="centresTitle">Other casting centres</h2>
+    <p data-i18n="centresText">Dhamrai is the main centre, but brass and bell-metal work survives elsewhere in Bangladesh too:</p>
+    <div id="centres-list" class="centres"></div>
+  </section>
+
+  <!-- CRAFTS -->
+  <section class="tab-panel" id="tab-crafts">
+    <h2 data-i18n="craftsTitle">Crafts explorer</h2>
+    <p data-i18n="craftsSub">10 traditional items. Alloy and technique shown are typical workshop practice. Tap a card for its care note; save favourites.</p>
+    <div class="controls">
+      <input id="craft-search" type="search" data-i18n-ph="searchPh" placeholder="Search crafts… (try &quot;cymbal&quot; or &quot;করতাল&quot;)" aria-label="Search crafts">
+      <select id="craft-alloy" aria-label="Alloy">
+        <option value="all" data-i18n="allAlloys">All alloys</option>
+        <option value="brass" data-i18n="alloyBrass">Brass</option>
+        <option value="bell-metal" data-i18n="alloyBellMetal">Bell-metal</option>
+        <option value="bronze" data-i18n="alloyBronze">Bronze</option>
+      </select>
+      <select id="craft-tech" aria-label="Technique">
+        <option value="all" data-i18n="allTechs">All techniques</option>
+        <option value="lost-wax" data-i18n="techLostWax">Lost-wax</option>
+        <option value="clay" data-i18n="techClay">Clay</option>
+        <option value="sand" data-i18n="techSand">Sand</option>
+        <option value="spoon" data-i18n="techSpoon">Spoon</option>
+        <option value="plate" data-i18n="techPlate">Plate</option>
+      </select>
+      <label class="fav-only"><input id="fav-only" type="checkbox"> <span data-i18n="favOnly">Favourites only</span></label>
+    </div>
+    <p id="craft-count" class="count" data-testid="craft-count"></p>
+    <div id="crafts-grid" class="moves-grid"></div>
+    <p class="count" data-i18n="typicalNote">Alloy and technique are typical workshop practice.</p>
+  </section>
+
+  <!-- TECHNIQUES -->
+  <section class="tab-panel" id="tab-techniques">
+    <h2 data-i18n="techTitle">Techniques</h2>
+    <p data-i18n="techSub">Five casting techniques documented by the ICH Courier, plus hammering — listed by heritagehub as one of the four processes of Dhamrai metalwork.</p>
+    <div id="tech-list" class="tech-list"></div>
+    <h2 data-i18n="compareTitle">Lost-wax vs hollow casting</h2>
+    <p data-i18n="compareSub">A general explainer — exact practice varies by workshop. Ask the artisan which process a piece was made with.</p>
+    <div id="compare-table"></div>
+  </section>
+
+  <!-- ALLOYS -->
+  <section class="tab-panel" id="tab-alloys">
+    <h2 data-i18n="alloysTitle">Alloys</h2>
+    <p data-i18n="alloysSub">Three main alloys are worked in Dhamrai. Composition notes are the standard mixes for each alloy.</p>
+    <div id="alloy-list" class="alloy-list"></div>
+    <h2 data-i18n="ashtadhatuTitle">Ashtadhatu — the eight metals</h2>
+    <div id="ashtadhatu-list" class="chips"></div>
+    <p id="ashtadhatu-note"></p>
+  </section>
+
+  <!-- REAL OR FAKE -->
+  <section class="tab-panel" id="tab-check">
+    <h2 data-i18n="checkTitle">Real or fake? Authenticity checklist</h2>
+    <p data-i18n="checkSub">Tick every sign you can see on the piece. Each tick is one point toward handmade. This is a guide, not a guarantee — when in doubt, ask a Dhamrai artisan.</p>
+    <p id="check-score" class="count" data-testid="check-score"></p>
+    <div id="check-verdict" aria-live="polite"></div>
+    <div id="check-list" class="check-list"></div>
+  </section>
+
+  <!-- CARE & VISIT -->
+  <section class="tab-panel" id="tab-care">
+    <h2 data-i18n="careTitle">Care guide</h2>
+    <p data-i18n="careSub">Do and don’t for each alloy. General care guidance — for a valuable or old piece, ask a Dhamrai artisan first.</p>
+    <div id="care-list" class="care-list"></div>
+    <h2 data-i18n="visitTitle">Visit planner — a trip to Dhamrai</h2>
+    <p data-i18n="visitSub">A checklist for a day in Dhamrai. Tick items as you plan. No prices, distances or contacts are listed here — verify them with artisans before you travel.</p>
+    <p id="visit-progress" class="count" data-testid="visit-progress"></p>
+    <div id="visit-list" class="visit-list"></div>
+  </section>
+
+  <!-- QUIZ -->
+  <section class="tab-panel" id="tab-quiz">
+    <h2 data-i18n="quizTitle">Brass of Dhamrai quiz</h2>
+    <p data-i18n="quizSub">10 questions from the guide. Best score is saved on this device.</p>
+    <p id="quiz-best" class="count" data-testid="quiz-best"></p>
+    <div id="quiz-start-box">
+      <button id="quiz-start-btn" class="btn" type="button" data-i18n="quizStart">Start quiz</button>
+    </div>
+    <div id="quiz-play" style="display:none">
+      <p id="quiz-qnum" class="count"></p>
+      <p id="quiz-qtext" class="quiz-q"></p>
+      <div id="quiz-options" class="quiz-opts"></div>
+      <p id="quiz-feedback" class="quiz-feedback" aria-live="polite"></p>
+      <button id="quiz-next" class="btn" type="button" style="display:none">Next</button>
+    </div>
+    <div id="quiz-result" style="display:none"></div>
+  </section>
+
+  <!-- DATA -->
+  <section class="data-box">
+    <button id="export-btn" class="btn ghost" type="button" data-i18n="exportBtn">Export my data</button>
+    <button id="import-btn" class="btn ghost" type="button" data-i18n="importBtn">Import data</button>
+    <input id="import-file" type="file" accept="application/json" hidden>
+    <button id="erase-btn" class="btn danger" type="button" data-i18n="eraseBtn">Erase everything</button>
+    <p id="data-msg" class="count" aria-live="polite"></p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p data-i18n="footer">100% offline · no accounts · data stays on this device. Educational guide only — not a buying guide, no prices listed. Verify with artisans before any purchase. Facts verified Dec 2026 (see README).</p>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/logic.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
